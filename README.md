@@ -22,6 +22,10 @@ Me chamo Gabriel Fuchelberguer Neves, tenho 17 anos e sou de São Paulo, estou c
     </a>
 </p>
 
+## 🏅 Meu diferencial: mentalidade de atleta
+ Fui atleta de alto rendimento de natação por 7 anos, e essa experiência fez com que eu desenvolvesse disciplina, resiliência, foco em metas e trabalho em equipe. 
+
+
 ---
 
 ### 🤖 Linguagens e Tecnologias
