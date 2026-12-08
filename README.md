@@ -2,7 +2,7 @@
 
 
 
-Me chamo Gabriel Fuchelberguer Neves, tenho 17 anos e sou de São Paulo, estou concluindo o ensino médio e faço curso técnico em desenvolvimento de sistemas. Gosto muito de tecnologia, sempre gosto de aprender coisas novas e aprender novas tecnologias.
+Me chamo Gabriel Fuchelberguer Neves, tenho 17 anos e sou de São Paulo, estou concluindo o ensino médio e faço curso técnico de desenvolvimento de sistemas. Gosto muito de tecnologia, sempre gosto de aprender coisas novas e aprender novas tecnologias.
 
 <p>
 </a> 
