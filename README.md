@@ -85,8 +85,8 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javasc
  
 <img 
     align="left" 
-    alt="PHP"
-    title="PHP" 
+    alt="Kotlin"
+    title="Kotlin" 
     width="30px"  
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"
  />
